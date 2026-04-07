@@ -64,6 +64,80 @@
             "multichoice": true
         },
         {
+            "id": "collection_1",
+            "type": "collection",
+            "format": "collection",
+            "label": "hero_slider",
+            "description": null,
+            "labelHTML": null,
+            "item_label": "hero_slider",
+            "icon": "sicon-list-add",
+            "fields": [
+                {
+                    "id": "collection_1.title_1",
+                    "type": "static",
+                    "format": "title",
+                    "label": "Title 1",
+                    "value": null,
+                    "variant": "h1",
+                    "icon": "sicon-format-text"
+                },
+                {
+                    "id": "collection_1.description_1",
+                    "type": "static",
+                    "format": "description",
+                    "label": "Description 1",
+                    "value": null,
+                    "variant": "h1",
+                    "icon": "sicon-format-size"
+                },
+                {
+                    "id": "collection_1.image",
+                    "type": "string",
+                    "format": "image",
+                    "label": "Image",
+                    "description": null,
+                    "labelHTML": null,
+                    "placeholder": "e.g. https://hostname.com/image.png",
+                    "icon": "sicon-image",
+                    "value": null,
+                    "required": false
+                },
+                {
+                    "id": "collection_1.collection_2",
+                    "type": "collection",
+                    "format": "collection",
+                    "label": "categories",
+                    "description": null,
+                    "labelHTML": null,
+                    "item_label": null,
+                    "icon": "sicon-list-add",
+                    "fields": [],
+                    "value": [],
+                    "minLength": 1,
+                    "maxLength": 5
+                },
+                {
+                    "id": "collection_1.text_area",
+                    "type": "string",
+                    "format": "textarea",
+                    "label": "Text Area",
+                    "description": null,
+                    "labelHTML": null,
+                    "placeholder": "Your text here",
+                    "icon": "sicon-typography",
+                    "value": null,
+                    "multilanguage": false,
+                    "required": false,
+                    "minLength": 20,
+                    "maxLength": 255
+                }
+            ],
+            "value": [],
+            "minLength": 1,
+            "maxLength": 5
+        },
+        {
             "type": "boolean",
             "icon": "sicon-toggle-off",
             "label": "وضع عمودي للمنتجات في مربع المنتجات الثابتة في الصفحة الرئيسية",
@@ -269,6 +343,20 @@
             "required": false,
             "value": false,
             "selected": true
+        },
+        {
+            "id": "collection",
+            "type": "collection",
+            "format": "collection",
+            "label": "Collection",
+            "description": null,
+            "labelHTML": null,
+            "item_label": null,
+            "icon": "sicon-list-add",
+            "fields": [],
+            "value": [],
+            "minLength": 1,
+            "maxLength": 5
         }
     ],
     "components": [
